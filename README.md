@@ -1,3 +1,5 @@
+COMING SOON!!
+
 # 🤖 Auto-Airdrop Hunter
 
 > Autonomous multi-account airdrop hunter with Telegram listening, smart evaluation, browser automation, and execution ledger.
