@@ -1,0 +1,14 @@
+[Unit]
+Description=Daily Airdrop Hunter Agent (Batch Mode — One-Shot Screening via agent.py --mode smart)
+After=network.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/vrz1668/Desktop/ai-agent-airdrop/
+ExecStart=/home/vrz1668/Desktop/ai-agent-airdrop/.venv/bin/python agent.py --mode smart
+User=vrz1668
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=/home/vrz1668/Desktop/ai-agent-airdrop/config/cryptorank.env
+
+[Install]
+WantedBy=multi-user.target

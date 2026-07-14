@@ -1,0 +1,15 @@
+[Unit]
+Description=Fully Autonomous Airdrop Hunter Bot — Live Telegram Listener
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/vrz1668/Desktop/ai-agent-airdrop/
+ExecStart=/home/vrz1668/Desktop/ai-agent-airdrop/.venv/bin/python agent.py --mode live
+Restart=always
+RestartSec=10
+User=vrz1668
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

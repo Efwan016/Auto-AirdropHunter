@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.session
+*.session-journal
+browser_profiles/
+screenshots/
+logs/
+*.log
+state/
+config/telegram_notifier.json
+config/cryptorank.env
+config/accounts.json

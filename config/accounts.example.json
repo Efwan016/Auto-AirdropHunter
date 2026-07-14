@@ -1,0 +1,10 @@
+[
+  {
+    "account_id": "account-1",
+    "real_email": "you@example.com",
+    "email_password": "your_email_password",
+    "metamask_password": "your_wallet_password",
+    "wallet_private_key": "your_private_key",
+    "proxy": ""
+  }
+]
